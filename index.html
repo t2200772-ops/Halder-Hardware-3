@@ -6,159 +6,171 @@
     <title>HALDER HARDWARE & SANITARY</title>
     <meta name="description" content="Premium Hardware & Sanitaryware in Helencha, Bagdah. Free consultations, bulk supply, local delivery.">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="light-theme">
+<body class="dark-theme"> <!-- Default to premium dark theme -->
+    
+    <!-- Background Elements -->
+    <div class="bg-gradient-1"></div>
+    <div class="bg-gradient-2"></div>
+
     <!-- Navigation -->
     <nav class="navbar">
         <div class="logo">
-            <h1>HH<span>&</span>S</h1>
+            <h1>HALDER<span>.</span></h1>
         </div>
         <div class="nav-links">
-            <a href="#home">Home</a>
+            <a href="#home">Collection</a>
             <a href="#services">Services</a>
-            <a href="#products">Products</a>
-            <a href="#showroom">Showroom</a>
-            <a href="#contact">Contact</a>
+            <a href="#products">Catalog</a>
+            <a href="#showroom">Atelier</a>
+            <a href="#contact">Connect</a>
         </div>
         <div class="nav-actions">
-            <button id="themeToggle" class="btn-icon" aria-label="Toggle Dark Mode">
-                <i class="fa-solid fa-moon"></i>
+            <button id="themeToggle" class="btn-icon" aria-label="Toggle Theme">
+                <i class="fa-solid fa-sun"></i>
             </button>
-            <button class="btn-primary" onclick="window.open('https://wa.me/918348439554', '_blank')">Inquiry</button>
+            <button class="btn-primary" onclick="window.open('https://wa.me/918348439554', '_blank')">Inquire</button>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <header id="home" class="hero">
-        <div class="hero-content">
-            <span class="badge">Premium Quality</span>
-            <h1>HALDER HARDWARE & SANITARY</h1>
-            <p>Your one-stop destination for premium sanitaryware, bath fittings, designer hardware, and electricals in Helencha.</p>
-            <div class="hero-buttons">
-                <a href="#products" class="btn-primary">Explore Products</a>
-                <button class="btn-secondary" onclick="alert('App is coming soon!')"><i class="fa-brands fa-google-play"></i> Get Our App</button>
+    <header id="home" class="hero section">
+        <div class="hero-content reveal-up">
+            <span class="badge reveal-up" style="transition-delay: 0.1s;">Uncompromising Quality</span>
+            <h1 class="reveal-up" style="transition-delay: 0.2s;">ELEVATE YOUR <br><span class="text-gradient">SPACES.</span></h1>
+            <p class="reveal-up" style="transition-delay: 0.3s;">The premier destination for luxury sanitaryware, architectural hardware, and high-end electricals in Helencha.</p>
+            <div class="hero-buttons reveal-up" style="transition-delay: 0.4s;">
+                <a href="#products" class="btn-primary">View Collection</a>
+                <button class="btn-secondary" onclick="alert('Exclusive App Experience Coming Soon!')">
+                    <i class="fa-brands fa-google-play"></i> Get Our App
+                </button>
+            </div>
+        </div>
+        <div class="hero-visual reveal-up" style="transition-delay: 0.5s;">
+            <!-- Placeholder for a stunning architectural render or showroom shot -->
+            <div class="glass-pane">
+                <i class="fa-solid fa-gem gold-icon"></i>
+                <p>Luxury Materials</p>
+            </div>
+            <div class="glass-pane secondary">
+                <i class="fa-solid fa-medal gold-icon"></i>
+                <p>Curated Selection</p>
             </div>
         </div>
     </header>
 
     <!-- Services Section -->
     <section id="services" class="section services">
-        <div class="section-header">
-            <h2>Our Services</h2>
-            <p>We provide exceptional services tailored to your needs.</p>
+        <div class="section-header reveal-up">
+            <span class="eyebrow">Our Expertise</span>
+            <h2>Bespoke Services</h2>
         </div>
         <div class="service-grid">
-            <div class="service-card">
-                <div class="icon-box"><i class="fa-solid fa-comments"></i></div>
-                <h3>Free Consultations</h3>
-                <p>Expert advice to help you choose the right products for your home.</p>
+            <div class="service-card reveal-up" style="transition-delay: 0.1s;">
+                <div class="icon-box"><i class="fa-solid fa-pen-nib"></i></div>
+                <h3>Expert Consultation</h3>
+                <p>Personalized design advice to ensure every piece perfectly matches your architectural vision.</p>
             </div>
-            <div class="service-card">
-                <div class="icon-box"><i class="fa-solid fa-truck-fast"></i></div>
-                <h3>Local Delivery</h3>
-                <p>Fast and reliable delivery within the local area.</p>
-            </div>
-            <div class="service-card">
+            <div class="service-card reveal-up" style="transition-delay: 0.2s;">
                 <div class="icon-box"><i class="fa-solid fa-boxes-stacked"></i></div>
-                <h3>Bulk Supply</h3>
-                <p>Wholesale rates and bulk supplies for large projects.</p>
+                <h3>Bulk Provision</h3>
+                <p>Exclusive rates and seamless supply chain management for large-scale developments.</p>
             </div>
-            <div class="service-card">
+            <div class="service-card reveal-up" style="transition-delay: 0.3s;">
+                <div class="icon-box"><i class="fa-solid fa-truck"></i></div>
+                <h3>White-Glove Delivery</h3>
+                <p>Prompt, secure, and fully insured local delivery for all our premium fixtures.</p>
+            </div>
+            <div class="service-card reveal-up" style="transition-delay: 0.4s;">
                 <div class="icon-box"><i class="fa-brands fa-whatsapp"></i></div>
-                <h3>WhatsApp Orders</h3>
-                <p>Seamless ordering directly through WhatsApp.</p>
+                <h3>Concierge Ordering</h3>
+                <p>Direct priority support and ordering through our dedicated WhatsApp line.</p>
             </div>
         </div>
     </section>
 
     <!-- Products Section -->
     <section id="products" class="section products">
-        <div class="section-header">
-            <h2>Our Products</h2>
-            <p>Browse our extensive collection of premium materials.</p>
+        <div class="section-header reveal-up">
+            <span class="eyebrow">The Catalog</span>
+            <h2>Curated Collections</h2>
         </div>
-        <div class="category-filter">
-            <button class="filter-btn active" data-filter="all">All</button>
+        
+        <div class="category-filter reveal-up">
+            <button class="filter-btn active" data-filter="all">All Pieces</button>
             <button class="filter-btn" data-filter="sanitaryware">Sanitaryware</button>
             <button class="filter-btn" data-filter="bath-fittings">Bath Fittings</button>
-            <button class="filter-btn" data-filter="designer-hardware">Designer Hardware</button>
+            <button class="filter-btn" data-filter="designer-hardware">Architectural Hardware</button>
             <button class="filter-btn" data-filter="pipes">Pipes & Fittings</button>
-            <button class="filter-btn" data-filter="electricals">Electricals & Lighting</button>
+            <button class="filter-btn" data-filter="electricals">Lighting & Electricals</button>
             <button class="filter-btn" data-filter="construction">Construction</button>
         </div>
 
         <div class="product-grid" id="productGrid">
-            <!-- Populated by JS -->
+            <!-- Populated dynamically by JS with reveal-up classes -->
         </div>
     </section>
 
     <!-- Showroom & Owner Section -->
     <section id="showroom" class="section showroom">
         <div class="showroom-container">
-            <div class="showroom-gallery">
+            <div class="showroom-gallery reveal-up">
                 <div class="image-placeholder showroom-img">
-                    <i class="fa-solid fa-store"></i>
-                    <p>Showroom Picture Here</p>
+                    <i class="fa-solid fa-archway gold-icon"></i>
+                    <p>Showroom / Atelier Imagery</p>
                 </div>
             </div>
-            <div class="owner-info">
+            <div class="owner-info reveal-up" style="transition-delay: 0.2s;">
                 <div class="image-placeholder owner-img">
-                    <i class="fa-solid fa-user-tie"></i>
-                    <p>Owner Picture Here</p>
+                    <i class="fa-regular fa-user gold-icon"></i>
                 </div>
                 <h3>Tarun Halder</h3>
-                <p class="role">Owner, Halder Hardware & Sanitary</p>
-                <p class="bio">Dedicated to providing the best quality hardware and sanitary products with unparalleled customer service since day one.</p>
+                <p class="role">Founder & Director</p>
+                <div class="separator"></div>
+                <p class="bio">"We believe that the hardware in your home isn't just functional; it is the jewelry of your architecture. Our mission is to source only the finest materials for your masterpieces."</p>
             </div>
         </div>
     </section>
 
     <!-- Contact Section -->
     <section id="contact" class="section contact">
-        <div class="section-header">
-            <h2>Visit Us</h2>
-            <p>We'd love to hear from you.</p>
+        <div class="section-header reveal-up">
+            <span class="eyebrow">Reach Out</span>
+            <h2>Connect With Us</h2>
         </div>
         <div class="contact-grid">
-            <div class="contact-info">
+            <div class="contact-info reveal-up">
                 <div class="info-item">
-                    <i class="fa-solid fa-location-dot"></i>
+                    <i class="fa-solid fa-location-dot gold-icon"></i>
                     <div>
-                        <h4>Address</h4>
+                        <h4>The Atelier</h4>
                         <p>Helencha, Bagdah<br>North 24 Pgs, Pin Code 743270</p>
                     </div>
                 </div>
                 <div class="info-item">
-                    <i class="fa-solid fa-clock"></i>
+                    <i class="fa-regular fa-clock gold-icon"></i>
                     <div>
-                        <h4>Working Hours</h4>
-                        <p>Friday to Wednesday: 7:00 AM - 10:30 PM<br><span class="closed">Thursday: Closed</span></p>
+                        <h4>Operating Hours</h4>
+                        <p>Fri - Wed: 7:00 AM - 10:30 PM<br><span class="closed">Thursday: Private Appointments Only (Closed)</span></p>
                     </div>
                 </div>
                 <div class="info-item">
-                    <i class="fa-solid fa-phone"></i>
+                    <i class="fa-solid fa-phone gold-icon"></i>
                     <div>
-                        <h4>Contact</h4>
-                        <p>Main: +91 8348439554<br>Alt: +91 9064990977</p>
-                    </div>
-                </div>
-                <div class="info-item">
-                    <i class="fa-brands fa-whatsapp"></i>
-                    <div>
-                        <h4>WhatsApp</h4>
-                        <p>+91 8348439554</p>
+                        <h4>Direct Line</h4>
+                        <p>+91 83484 39554<br>+91 90649 90977 (Alt)</p>
                     </div>
                 </div>
             </div>
-            <div class="contact-map">
+            <div class="contact-map reveal-up" style="transition-delay: 0.2s;">
                 <div class="map-placeholder">
                     <a href="https://maps.app.goo.gl/b8fgEBQ7dEz6mgi47" target="_blank" class="btn-primary">
-                        <i class="fa-solid fa-map-location-dot"></i> Open in Google Maps
+                        <i class="fa-solid fa-map-location-dot"></i> View Location
                     </a>
                 </div>
             </div>
@@ -167,12 +179,13 @@
 
     <!-- Footer -->
     <footer>
-        <div class="footer-content">
+        <div class="footer-content reveal-up">
             <div class="footer-logo">
-                <h2>HALDER HARDWARE & SANITARY</h2>
-                <p>Premium hardware and sanitaryware solutions.</p>
+                <h2>HALDER<span>.</span></h2>
+                <p>Setting the standard in architectural hardware and sanitary design.</p>
             </div>
-            <p>&copy; 2026 Halder Hardware & Sanitary. All rights reserved.</p>
+            <div class="footer-separator"></div>
+            <p class="copyright">&copy; 2026 Halder Hardware & Sanitary. Distinctive Quality.</p>
         </div>
     </footer>
 
