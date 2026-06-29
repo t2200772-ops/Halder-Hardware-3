@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HALDER HARDWARE & SANITARY</title>
+    <meta name="description" content="Premium Hardware & Sanitaryware in Helencha, Bagdah. Free consultations, bulk supply, local delivery.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="light-theme">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>HH<span>&</span>S</h1>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#products">Products</a>
+            <a href="#showroom">Showroom</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button id="themeToggle" class="btn-icon" aria-label="Toggle Dark Mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <button class="btn-primary" onclick="window.open('https://wa.me/918348439554', '_blank')">Inquiry</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">Premium Quality</span>
+            <h1>HALDER HARDWARE & SANITARY</h1>
+            <p>Your one-stop destination for premium sanitaryware, bath fittings, designer hardware, and electricals in Helencha.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn-primary">Explore Products</a>
+                <button class="btn-secondary" onclick="alert('App is coming soon!')"><i class="fa-brands fa-google-play"></i> Get Our App</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="section-header">
+            <h2>Our Services</h2>
+            <p>We provide exceptional services tailored to your needs.</p>
+        </div>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-comments"></i></div>
+                <h3>Free Consultations</h3>
+                <p>Expert advice to help you choose the right products for your home.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-truck-fast"></i></div>
+                <h3>Local Delivery</h3>
+                <p>Fast and reliable delivery within the local area.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-boxes-stacked"></i></div>
+                <h3>Bulk Supply</h3>
+                <p>Wholesale rates and bulk supplies for large projects.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-brands fa-whatsapp"></i></div>
+                <h3>WhatsApp Orders</h3>
+                <p>Seamless ordering directly through WhatsApp.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section products">
+        <div class="section-header">
+            <h2>Our Products</h2>
+            <p>Browse our extensive collection of premium materials.</p>
+        </div>
+        <div class="category-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="sanitaryware">Sanitaryware</button>
+            <button class="filter-btn" data-filter="bath-fittings">Bath Fittings</button>
+            <button class="filter-btn" data-filter="designer-hardware">Designer Hardware</button>
+            <button class="filter-btn" data-filter="pipes">Pipes & Fittings</button>
+            <button class="filter-btn" data-filter="electricals">Electricals & Lighting</button>
+            <button class="filter-btn" data-filter="construction">Construction</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Populated by JS -->
+        </div>
+    </section>
+
+    <!-- Showroom & Owner Section -->
+    <section id="showroom" class="section showroom">
+        <div class="showroom-container">
+            <div class="showroom-gallery">
+                <div class="image-placeholder showroom-img">
+                    <i class="fa-solid fa-store"></i>
+                    <p>Showroom Picture Here</p>
+                </div>
+            </div>
+            <div class="owner-info">
+                <div class="image-placeholder owner-img">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <p>Owner Picture Here</p>
+                </div>
+                <h3>Tarun Halder</h3>
+                <p class="role">Owner, Halder Hardware & Sanitary</p>
+                <p class="bio">Dedicated to providing the best quality hardware and sanitary products with unparalleled customer service since day one.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="section-header">
+            <h2>Visit Us</h2>
+            <p>We'd love to hear from you.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p>Helencha, Bagdah<br>North 24 Pgs, Pin Code 743270</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <h4>Working Hours</h4>
+                        <p>Friday to Wednesday: 7:00 AM - 10:30 PM<br><span class="closed">Thursday: Closed</span></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Contact</h4>
+                        <p>Main: +91 8348439554<br>Alt: +91 9064990977</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <p>+91 8348439554</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-map">
+                <div class="map-placeholder">
+                    <a href="https://maps.app.goo.gl/b8fgEBQ7dEz6mgi47" target="_blank" class="btn-primary">
+                        <i class="fa-solid fa-map-location-dot"></i> Open in Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>HALDER HARDWARE & SANITARY</h2>
+                <p>Premium hardware and sanitaryware solutions.</p>
+            </div>
+            <p>&copy; 2026 Halder Hardware & Sanitary. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
